@@ -1,0 +1,85 @@
+{
+  "n_found": 2137,
+  "n_skipped_unknown_class": 0,
+  "n_corrupted": 0,
+  "n_exact_duplicates_removed": 0,
+  "n_duplicate_label_conflicts": 0,
+  "n_final": 2137,
+  "n_specimens": 86,
+  "resolution_min": [
+    4000,
+    3000
+  ],
+  "resolution_max": [
+    4000,
+    3000
+  ],
+  "images_per_class": {
+    "Bacterial Gill Disease": 275,
+    "Bacterial Red Disease": 653,
+    "Epizootic Ulcerative Syndrome": 332,
+    "Healthy Fish": 877
+  },
+  "specimens_per_class": {
+    "Bacterial Gill Disease": 27,
+    "Bacterial Red Disease": 35,
+    "Epizootic Ulcerative Syndrome": 14,
+    "Healthy Fish": 10
+  },
+  "images_per_species": {
+    "Grass_carp_(Ctenopharyngodon idella)": 641,
+    "Rui_(Labeo rohita)": 819,
+    "Silver_carp_(Hypophthalmichthys molitrix)": 677
+  },
+  "images_per_specimen": {
+    "min": 4,
+    "median": 15.0,
+    "max": 109
+  },
+  "class_species_crosstab": {
+    "Grass_carp_(Ctenopharyngodon idella)": {
+      "Bacterial Gill Disease": 106,
+      "Bacterial Red Disease": 227,
+      "Epizootic Ulcerative Syndrome": 86,
+      "Healthy Fish": 222
+    },
+    "Rui_(Labeo rohita)": {
+      "Bacterial Gill Disease": 82,
+      "Bacterial Red Disease": 266,
+      "Epizootic Ulcerative Syndrome": 212,
+      "Healthy Fish": 259
+    },
+    "Silver_carp_(Hypophthalmichthys molitrix)": {
+      "Bacterial Gill Disease": 87,
+      "Bacterial Red Disease": 160,
+      "Epizootic Ulcerative Syndrome": 34,
+      "Healthy Fish": 396
+    }
+  },
+  "metadata_check": {
+    "found": true,
+    "columns": [
+      "image_id",
+      "image_path",
+      "health_condition",
+      "fish_category",
+      "specimen_id",
+      "location",
+      "capture_condition",
+      "image_format",
+      "image_width",
+      "image_height",
+      "preprocessing",
+      "notes"
+    ],
+    "rows": 2137,
+    "rows_vs_images_found_diff": 0
+  },
+  "fold_sizes_images": {
+    "0": 440,
+    "1": 377,
+    "2": 477,
+    "3": 470,
+    "4": 373
+  }
+}
