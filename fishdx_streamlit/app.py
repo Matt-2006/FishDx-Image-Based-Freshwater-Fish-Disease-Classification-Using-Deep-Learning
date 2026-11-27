@@ -1,4 +1,5 @@
 """FishDx - Streamlit demo: foto ikan -> prediksi Healthy / BRD / EUS / BGD."""
+import io
 import os
 from pathlib import Path
 
@@ -166,34 +167,46 @@ if not model_ok:
                 "`model/` folder next to `app.py`, then reload this page.")
     st.stop()
 
+MODES = [":material/image: Upload photo", ":material/photo_camera: Take photo"]
+MODE_CAM = MODES[1]
+
+
+def clear_photo() -> None:
+    st.session_state["photo"] = None
+    st.session_state["reset_n"] += 1       # key baru -> uploader & kamera ter-reset
+
+
+st.session_state.setdefault("photo", None)   # bytes foto yang sudah di-upload / diambil
 n = st.session_state["reset_n"]
-tab_up, tab_cam = st.tabs([":material/image: Upload photo", ":material/photo_camera: Take photo"])
-with tab_up:
-    f_up = st.file_uploader("Upload a photo of the fish", type=["jpg", "jpeg", "png"],
-                            label_visibility="collapsed", key=f"up_{n}")
-with tab_cam:
-    f_cam = st.camera_input("Take a photo", label_visibility="collapsed", key=f"cam_{n}")
-f = f_up or f_cam
 
-st.markdown('<div class="samples">' + "".join(
-    f'<div class="sample">{fish_svg(str(i), top, bottom, fin)}<div>{label}</div></div>'
-    for i, (label, top, bottom, fin) in enumerate(SAMPLES)) + "</div>", unsafe_allow_html=True)
+# ---------------------------------------------------------------- INPUT VIEW (belum ada foto)
+if st.session_state["photo"] is None:
+    # Bukan st.tabs: st.tabs merender semua tab sekaligus sehingga kamera selalu menyala.
+    # Dengan selector ini widget kamera baru dibuat (dan kamera baru aktif) saat "Take photo" dipilih.
+    mode = st.segmented_control("Input mode", MODES, default=MODES[0], key="input_mode",
+                                label_visibility="collapsed") or MODES[0]
+    f = None
+    if mode == MODE_CAM:
+        f = st.camera_input("Take photo", label_visibility="collapsed", key=f"cam_{n}")
+    else:
+        f = st.file_uploader("Upload a photo of the fish", type=["jpg", "jpeg", "png"],
+                             label_visibility="collapsed", key=f"up_{n}")
+    if f is not None:
+        st.session_state["photo"] = f.getvalue()
+        st.rerun()                           # langsung pindah ke tampilan result
 
-with st.container(key="statusbar"):
-    c_msg, c_btn = st.columns([12, 1], vertical_alignment="center")
-    with c_msg:
-        msg = "Upload or take a photo to get a prediction." if f is None else "Prediction ready."
-        st.markdown(f'<div class="status"><span class="spark">{SPARK}</span><span>{msg}</span></div>',
-                    unsafe_allow_html=True)
-    with c_btn:
-        if st.button("Reset", icon=":material/refresh:", help="Clear the photo", key="reset_btn"):
-            st.session_state["reset_n"] += 1
-            st.rerun()
-
-if f is None:
+    st.markdown('<div class="samples">' + "".join(
+        f'<div class="sample">{fish_svg(str(i), top, bottom, fin)}<div>{label}</div></div>'
+        for i, (label, top, bottom, fin) in enumerate(SAMPLES)) + "</div>", unsafe_allow_html=True)
+    with st.container(key="statusbar"):
+        st.markdown(f'<div class="status"><span class="spark">{SPARK}</span>'
+                    '<span>Upload or take a photo to get a prediction.</span></div>', unsafe_allow_html=True)
     st.stop()
 
-im = Image.open(f)
+# ---------------------------------------------------------------- RESULT VIEW
+st.button("Clear photo", icon=":material/delete:", key="clear_btn", on_click=clear_photo)
+
+im = Image.open(io.BytesIO(st.session_state["photo"]))
 st.write("")
 col_img, col_res = st.columns(2)
 with col_img:

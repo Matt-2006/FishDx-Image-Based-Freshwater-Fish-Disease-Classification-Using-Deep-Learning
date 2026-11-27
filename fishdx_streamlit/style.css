@@ -20,7 +20,17 @@ h1,h2,h3,h4,p,span,label,div { letter-spacing:.005em; }
 .hero h1 .dx { color:#3b8cff; }
 .hero-sub { color:var(--muted); font-size:1.15rem; line-height:1.55; max-width:680px; margin:0 0 1.6rem; }
 
-/* ---- Tabs as pills ---- */
+/* ---- Input mode selector (pill, tampil seperti tab) ---- */
+.st-key-input_mode [data-testid="stButtonGroup"] { gap:.8rem; }
+.st-key-input_mode button { height:auto; padding:.8rem 1.5rem; border-radius:14px !important;
+  background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.07); color:#cbd6ea; }
+.st-key-input_mode button p { font-size:1.12rem; font-weight:600; }
+.st-key-input_mode button:hover { background:rgba(255,255,255,.1); color:#fff; }
+.st-key-input_mode button[kind="segmented_controlActive"] { color:#fff; border:1px solid var(--blue);
+  background:linear-gradient(180deg,rgba(59,130,246,.38),rgba(28,66,150,.38)); box-shadow:0 0 22px rgba(59,130,246,.28); }
+.st-key-input_mode { margin-bottom:1rem; }
+
+/* ---- Tabs as pills (cadangan) ---- */
 [data-baseweb="tab-list"] { gap:.8rem; border:none; background:transparent; }
 [data-baseweb="tab-highlight"], [data-baseweb="tab-border"] { display:none !important; }
 button[data-baseweb="tab"] { height:auto; padding:.8rem 1.5rem; border-radius:14px;
@@ -68,9 +78,12 @@ button[data-baseweb="tab"][aria-selected="true"] { color:#fff; border:1px solid 
 .status .spark { width:40px; height:40px; border-radius:50%; flex:none; display:grid; place-items:center;
   background:rgba(59,130,246,.28); border:1px solid rgba(76,155,255,.5); }
 .status .spark svg { width:20px; height:20px; }
-.st-key-statusbar button { background:rgba(255,255,255,.08); border:none; border-radius:12px; min-height:2.6rem; }
-.st-key-statusbar button [data-testid="stMarkdownContainer"] { display:none; }
-.st-key-statusbar button:hover { background:rgba(59,130,246,.3); }
+
+/* ---- Clear photo button ---- */
+.st-key-clear_btn button { background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.14); border-radius:12px;
+  padding:.55rem 1.3rem; color:#e6edf8; }
+.st-key-clear_btn button p { font-size:1.02rem; font-weight:600; }
+.st-key-clear_btn button:hover { background:rgba(239,68,68,.22); border-color:rgba(239,68,68,.6); color:#fff; }
 
 /* ---- Results ---- */
 [data-testid="stImage"] img { border-radius:16px; border:1px solid rgba(255,255,255,.1); }
