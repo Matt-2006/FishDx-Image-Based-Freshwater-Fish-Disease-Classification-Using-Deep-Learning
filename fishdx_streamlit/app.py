@@ -238,7 +238,7 @@ rows = "".join(
     f'<span class="t"><span class="f" style="display:block;width:{min(max(p, 0), 1) * 100:.1f}%;'
     f'background:{COLORS.get(SHORT[i] if i < len(SHORT) else "", "#3b82f6")}"></span></span>'
     f'<span class="p">{p:.1%}</span></div>' for i, p in enumerate(probs))
-st.markdown(f'<div class="bars"><h4>Probability per class</h4>{rows}</div>', unsafe_allow_html=True)
+st.markdown(f'<div class="bars"><div class="bars-title">Probability per class</div>{rows}</div>', unsafe_allow_html=True)
 
 st.info("This is a first-pass screening aid, not a diagnosis. Confirm any suspected disease with an aquaculture "
         "health expert. Trained on carp (Grass Carp, Rohu, Silver Carp) from Bangladesh farms.")
