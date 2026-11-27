@@ -56,12 +56,14 @@ button[data-baseweb="tab"][aria-selected="true"] { color:#fff; border:1px solid 
   font-size:1.5rem; font-weight:700; color:#fff; }
 [data-testid="stFileUploaderDropzoneInstructions"]::after { content:"20 MB per file \00B7  JPG, PNG";
   font-size:1.05rem; color:var(--muted); margin-top:.45rem; }
-[data-testid="stFileUploaderDropzone"] button { font-size:0 !important; background:#2f7be8; border:none; color:#fff;
+[data-testid="stFileUploaderDropzone"] button:not([data-testid="stBaseButton-minimal"]) { font-size:0 !important; background:#2f7be8; border:none; color:#fff;
   border-radius:10px; padding:.7rem 2rem; margin-top:.4rem; box-shadow:0 6px 18px rgba(47,123,232,.35); }
-[data-testid="stFileUploaderDropzone"] button > * { display:none !important; }
-[data-testid="stFileUploaderDropzone"] button::after { content:"Browse File"; font-size:1.05rem; font-weight:600; }
-[data-testid="stFileUploaderDropzone"] button:hover { background:#4189f0; }
-[data-testid="stFileUploaderFile"] { border-radius:12px; }
+[data-testid="stFileUploaderDropzone"] button:not([data-testid="stBaseButton-minimal"]) > * { display:none !important; }
+[data-testid="stFileUploaderDropzone"] button:not([data-testid="stBaseButton-minimal"])::after { content:"Browse File"; font-size:1.05rem; font-weight:600; }
+[data-testid="stFileUploaderDropzone"] button:not([data-testid="stBaseButton-minimal"]):hover { background:#4189f0; }
+[data-testid="stFileUploaderFile"] { border-radius:12px; max-width:100%; }
+/* tombol hapus/dismiss pada file yang ditolak: biarkan kecil, jangan ikut gaya Browse File */
+[data-testid="stFileUploaderDeleteBtn"] button, button[data-testid="stBaseButton-minimal"] { font-size:inherit; padding:.25rem; min-height:0; }
 [data-testid="stCameraInput"] { border-radius:18px; overflow:hidden; border:1.5px solid rgba(76,155,255,.5); }
 
 /* ---- Sample cards ---- */
