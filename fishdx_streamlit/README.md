@@ -4,7 +4,9 @@ Struktur folder:
 
 ```
 fishdx_streamlit/
-├── app.py            # aplikasi Streamlit
+├── app.py            # aplikasi Streamlit (UI + inferensi)
+├── style.css         # tema dark-navy FishDx
+├── .streamlit/config.toml  # tema + batas upload 20 MB
 ├── model.py          # definisi arsitektur
 ├── requirements.txt
 └── model/
