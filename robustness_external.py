@@ -29,7 +29,7 @@ from PIL import Image, ImageOps
 from fishdx_streamlit.model import build_model
 
 # ============================== PATHS ==============================
-DATASET_DIR = r"Freshwater_Fish_Disease_Aquaculture_in_south_asia"
+DATASET_DIR = r"fishdx/data/Freshwater_Fish_Disease_Aquaculture_in_south_asia"
 CKPT_PATH = r"fishdx_streamlit/model/best.pt"                                                      
 TRAIN_DIR = r"fishdx/data/raw"                  
 OUT_DIR = r"robustness_external"

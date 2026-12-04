@@ -1,11 +1,11 @@
 {
-  "run": "e8_classweighted",
+  "run": "f1_final_seed100",
   "n_specimens": 86,
-  "n_specimens_mostly_wrong": 14,
-  "share_of_errors_from_them": 0.6946107784431138,
+  "n_specimens_mostly_wrong": 21,
+  "share_of_errors_from_them": 0.607565011820331,
   "species_error_rate": {
-    "Grass_carp_(Ctenopharyngodon idella)": 0.15288611544461778,
-    "Rui_(Labeo rohita)": 0.20146520146520147,
-    "Silver_carp_(Hypophthalmichthys molitrix)": 0.10487444608567208
+    "Grass_carp_(Ctenopharyngodon idella)": 0.1731669266770671,
+    "Rui_(Labeo rohita)": 0.2490842490842491,
+    "Silver_carp_(Hypophthalmichthys molitrix)": 0.15952732644017725
   }
 }

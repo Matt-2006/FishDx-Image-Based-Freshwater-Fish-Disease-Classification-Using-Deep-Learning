@@ -16,8 +16,8 @@
   },
   "best_epoch": 8,
   "epochs_run": 16,
-  "train_time_s": 65.19981929999994,
-  "sec_per_epoch": 4.0749887062499965,
+  "train_time_s": 63.145493399999395,
+  "sec_per_epoch": 3.946593337499962,
   "params": {
     "total": 1521956,
     "trainable": 1521956,
@@ -77,11 +77,11 @@
       ]
     ]
   },
-  "test_loss": 0.09513370896035686,
+  "test_loss": 0.0939790127412515,
   "val_macro_f1_best": 0.7911785327039564,
   "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
   "n_train": 1294,
   "n_val": 373,
   "n_test": 470,
-  "cpu_latency_ms": 4.131950000009965
+  "cpu_latency_ms": 3.8384100000257604
 }
