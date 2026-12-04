@@ -22,7 +22,7 @@ STD = (0.229, 0.224, 0.225)
 
 SHORT = ["Healthy", "BRD", "EUS", "BGD"]   # = SHORT_NAMES di notebook; urutan sama dengan CLASS_NAMES
 INFO = {
-    "Healthy": ("🟢", "No obvious signs of the three diseases in this photo."),
+    "Healthy": ("🟢", "No obvious signs of the three diseases in this photo. This does not rule out disease."),
     "BRD": ("🔴", "Bacterial Red Disease - typically reddish/haemorrhagic spots or patches on the skin and fins."),
     "EUS": ("🟠", "Epizootic Ulcerative Syndrome - typically red spots that progress into open ulcers."),
     "BGD": ("🟣", "Bacterial Gill Disease - affects the gills; look for pale, swollen or damaged gills."),
@@ -140,7 +140,7 @@ if model_ok:
 with st.sidebar:
     with st.container(key="settings_card"):
         st.subheader(":material/settings: Settings")
-        thresh = st.slider("Low confidence threshold", 0.30, 0.90, 0.60, 0.05,
+        thresh = st.slider("Low confidence threshold", 0.30, 0.90, 0.80, 0.05,
                            help="Below this confidence the app asks the user to retake the photo / consult an expert.")
     st.divider()
     st.subheader(":material/lightbulb: Tips")
@@ -241,4 +241,5 @@ rows = "".join(
 st.markdown(f'<div class="bars"><div class="bars-title">Probability per class</div>{rows}</div>', unsafe_allow_html=True)
 
 st.info("This is a first-pass screening aid, not a diagnosis. Confirm any suspected disease with an aquaculture "
-        "health expert. Trained on carp (Grass Carp, Rohu, Silver Carp) from Bangladesh farms.")
+        "health expert. Trained on carp (Grass Carp, Rohu, Silver Carp) from Bangladesh farms; it can be wrong "
+        "with high confidence on photos from other cameras, farms or species.")
