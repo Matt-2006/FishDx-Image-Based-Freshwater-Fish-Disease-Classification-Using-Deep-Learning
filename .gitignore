@@ -2,3 +2,6 @@ fishdx/data/
 fishdx/fishdx_results.zip
 fishdx/checkpoints/
 fishdx_streamlit/__pycache__
+fishdx_merged/data/
+fishdx_merged/fishdx_results.zip
+fishdx_merged/checkpoints/

@@ -1,0 +1,113 @@
+{
+  "n_found": 2137,
+  "n_skipped_unknown_class": 0,
+  "n_corrupted": 0,
+  "n_exact_duplicates_removed": 0,
+  "n_duplicate_label_conflicts": 0,
+  "n_final": 2885,
+  "n_specimens": 764,
+  "resolution_min": [
+    4000,
+    3000
+  ],
+  "resolution_max": [
+    4000,
+    3000
+  ],
+  "images_per_class": {
+    "Bacterial Gill Disease": 525,
+    "Bacterial Red Disease": 901,
+    "Epizootic Ulcerative Syndrome": 332,
+    "Healthy Fish": 1127
+  },
+  "specimens_per_class": {
+    "Bacterial Gill Disease": 256,
+    "Bacterial Red Disease": 276,
+    "Epizootic Ulcerative Syndrome": 14,
+    "Healthy Fish": 218
+  },
+  "images_per_species": {
+    "Grass_carp_(Ctenopharyngodon idella)": 641,
+    "Rui_(Labeo rohita)": 819,
+    "Silver_carp_(Hypophthalmichthys molitrix)": 677
+  },
+  "images_per_specimen": {
+    "min": 4,
+    "median": 15.0,
+    "max": 109
+  },
+  "class_species_crosstab": {
+    "Grass_carp_(Ctenopharyngodon idella)": {
+      "Bacterial Gill Disease": 106,
+      "Bacterial Red Disease": 227,
+      "Epizootic Ulcerative Syndrome": 86,
+      "Healthy Fish": 222
+    },
+    "Rui_(Labeo rohita)": {
+      "Bacterial Gill Disease": 82,
+      "Bacterial Red Disease": 266,
+      "Epizootic Ulcerative Syndrome": 212,
+      "Healthy Fish": 259
+    },
+    "Silver_carp_(Hypophthalmichthys molitrix)": {
+      "Bacterial Gill Disease": 87,
+      "Bacterial Red Disease": 160,
+      "Epizootic Ulcerative Syndrome": 34,
+      "Healthy Fish": 396
+    }
+  },
+  "metadata_check": {
+    "found": true,
+    "columns": [
+      "image_id",
+      "image_path",
+      "health_condition",
+      "fish_category",
+      "specimen_id",
+      "location",
+      "capture_condition",
+      "image_format",
+      "image_width",
+      "image_height",
+      "preprocessing",
+      "notes"
+    ],
+    "rows": 2137,
+    "rows_vs_images_found_diff": 0
+  },
+  "merged": true,
+  "kaggle": {
+    "n_found": 2444,
+    "n_used_class_match": 1050,
+    "unmapped_folders": {
+      "Bacterial diseases - Aeromoniasis": 350,
+      "Fungal diseases Saprolegniasis": 350,
+      "Parasitic diseases": 350,
+      "Viral diseases White tail disease": 344
+    },
+    "n_corrupted": 0,
+    "n_exact_duplicates_removed": 302,
+    "n_final": 748,
+    "dup_bits": 24,
+    "n_groups_invariant": 678,
+    "n_groups_plain": 679,
+    "group_size_median": 1.0,
+    "group_size_max": 4,
+    "images_per_class": {
+      "Bacterial Gill Disease": 250,
+      "Bacterial Red Disease": 248,
+      "Healthy Fish": 250
+    }
+  },
+  "images_per_source": {
+    "kaggle": 748,
+    "matsyadx": 2137
+  },
+  "fold_sizes_images": {
+    "0": 586,
+    "1": 526,
+    "2": 626,
+    "3": 624,
+    "4": 523
+  }
+}

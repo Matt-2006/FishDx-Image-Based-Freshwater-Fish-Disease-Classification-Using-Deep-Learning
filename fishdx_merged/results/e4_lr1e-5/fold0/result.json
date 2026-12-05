@@ -1,0 +1,88 @@
+{
+  "run": "e4_lr1e-5",
+  "fold": 0,
+  "cfg": {
+    "arch": "efficientnet_b0",
+    "pretrained": true,
+    "augment": true,
+    "optimizer": "adam",
+    "momentum": 0.9,
+    "lr": 1e-05,
+    "batch_size": 32,
+    "epochs": 40,
+    "patience": 8,
+    "class_weighted": false,
+    "seed": 42,
+    "ref": "e3_effnet_b0"
+  },
+  "best_epoch": 34,
+  "epochs_run": 40,
+  "train_time_s": 606.0504889000003,
+  "sec_per_epoch": 15.151262222500009,
+  "params": {
+    "total": 4012672,
+    "trainable": 4012672,
+    "size_mb": 15.30712890625
+  },
+  "test": {
+    "acc": 0.7798634812286689,
+    "macro_f1": 0.6186851933755958,
+    "precision": [
+      0.8596491228070176,
+      0.5679012345679012,
+      0.0,
+      0.96
+    ],
+    "recall": [
+      0.9919028340080972,
+      0.6388888888888888,
+      0.0,
+      0.9448818897637795
+    ],
+    "f1": [
+      0.9210526315789472,
+      0.6013071895424836,
+      0.0,
+      0.9523809523809523
+    ],
+    "support": [
+      247,
+      144,
+      68,
+      127
+    ],
+    "confusion": [
+      [
+        245,
+        2,
+        0,
+        0
+      ],
+      [
+        34,
+        92,
+        14,
+        4
+      ],
+      [
+        0,
+        67,
+        0,
+        1
+      ],
+      [
+        6,
+        1,
+        0,
+        120
+      ]
+    ]
+  },
+  "test_loss": 0.6110724258544908,
+  "val_macro_f1_best": 0.8128242730755956,
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "n_train": 1773,
+  "n_val": 526,
+  "n_test": 586,
+  "cpu_latency_ms": 9.724213333295967
+}

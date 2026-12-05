@@ -1,0 +1,9 @@
+true,pred_label,images
+EUS,BRD,168
+BRD,EUS,63
+BRD,Healthy,38
+Healthy,BGD,35
+BRD,BGD,21
+EUS,Healthy,13
+Healthy,BRD,11
+BGD,Healthy,3

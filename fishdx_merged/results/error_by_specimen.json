@@ -1,0 +1,12 @@
+{
+  "run": "f1_focal_g1",
+  "n_specimens": 764,
+  "n_specimens_mostly_wrong": 33,
+  "share_of_errors_from_them": 0.6392045454545454,
+  "species_error_rate": {
+    "Grass_carp_(Ctenopharyngodon idella)": 0.15132605304212168,
+    "Rui_(Labeo rohita)": 0.1746031746031746,
+    "Silver_carp_(Hypophthalmichthys molitrix)": 0.1358936484490399,
+    "kaggle_unknown": 0.026737967914438502
+  }
+}

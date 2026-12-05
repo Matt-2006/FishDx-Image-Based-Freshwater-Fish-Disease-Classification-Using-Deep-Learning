@@ -1,0 +1,87 @@
+{
+  "run": "e3_mobilenetv3s",
+  "fold": 0,
+  "cfg": {
+    "arch": "mobilenet_v3_small",
+    "pretrained": true,
+    "augment": true,
+    "optimizer": "adam",
+    "momentum": 0.9,
+    "lr": 0.0001,
+    "batch_size": 32,
+    "epochs": 40,
+    "patience": 8,
+    "class_weighted": false,
+    "seed": 42
+  },
+  "best_epoch": 16,
+  "epochs_run": 24,
+  "train_time_s": 116.52638139999908,
+  "sec_per_epoch": 4.855265891666629,
+  "params": {
+    "total": 1521956,
+    "trainable": 1521956,
+    "size_mb": 5.8058013916015625
+  },
+  "test": {
+    "acc": 0.8225255972696246,
+    "macro_f1": 0.6740925909769199,
+    "precision": [
+      0.9245283018867925,
+      0.6184971098265896,
+      0.15,
+      0.9921875
+    ],
+    "recall": [
+      0.9919028340080972,
+      0.7430555555555556,
+      0.04411764705882353,
+      1.0
+    ],
+    "f1": [
+      0.95703125,
+      0.6750788643533123,
+      0.06818181818181818,
+      0.996078431372549
+    ],
+    "support": [
+      247,
+      144,
+      68,
+      127
+    ],
+    "confusion": [
+      [
+        245,
+        1,
+        0,
+        1
+      ],
+      [
+        20,
+        107,
+        17,
+        0
+      ],
+      [
+        0,
+        65,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        127
+      ]
+    ]
+  },
+  "test_loss": 1.120394033638112,
+  "val_macro_f1_best": 0.8477327651118296,
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "n_train": 1773,
+  "n_val": 526,
+  "n_test": 586,
+  "cpu_latency_ms": 4.00822666658011
+}
