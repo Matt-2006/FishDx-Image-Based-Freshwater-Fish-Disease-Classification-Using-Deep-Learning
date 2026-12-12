@@ -25,10 +25,6 @@ The datasets are **not included** in this repository. Download them yourself and
 
 Merged dataset: 2,885 images (Healthy 1,127, BRD 901, BGD 525, EUS 332). Splits are 5-fold Stratified Group K-Fold, by fish for MatsyaDx-BD and by near-duplicate cluster (256-bit dHash, Hamming distance of at most 24, over flips and rotations) for Kaggle, so no individual appears in more than one split.
 
-Citation for the main dataset:
-
-> Salam, M. A. (2026). MatsyaDx-BD: An image dataset of freshwater fish diseases from aquaculture farms in Bangladesh. Mendeley Data, V2. https://doi.org/10.17632/sxkynv9t7n.2
-
 ## Repository layout
 
 ```
