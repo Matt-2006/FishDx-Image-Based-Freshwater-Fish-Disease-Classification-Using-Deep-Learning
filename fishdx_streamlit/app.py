@@ -241,5 +241,6 @@ rows = "".join(
 st.markdown(f'<div class="bars"><div class="bars-title">Probability per class</div>{rows}</div>', unsafe_allow_html=True)
 
 st.info("This is a first-pass screening aid, not a diagnosis. Confirm any suspected disease with an aquaculture "
-        "health expert. Trained on carp (Grass Carp, Rohu, Silver Carp) from Bangladesh farms; it can be wrong "
-        "with high confidence on photos from other cameras, farms or species.")
+        "health expert. Trained mainly on carp (Grass Carp, Rohu, Silver Carp) from Bangladesh farms, plus "
+        "mixed-source images from India and the web; it can be wrong with high confidence on photos from other "
+        "cameras, farms or species.")
