@@ -1,0 +1,5 @@
+GitHub repository : https://github.com/Matt-2006/FishDx-Image-Based-Freshwater-Fish-Disease-Classification-Using-Deep-Learning
+Streamlit app     : https://fishdx.streamlit.app/
+Demo video (max 1 min)     : <tempel link video demo>
+Presentation video (max 10 min) : <tempel link video presentasi>
+Final report (PDF) : <tempel link atau nama file>

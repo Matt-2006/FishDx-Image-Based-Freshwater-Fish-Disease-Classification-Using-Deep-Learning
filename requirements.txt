@@ -1,0 +1,14 @@
+# Experiments (notebook FishDx_Experiment_Merged.ipynb) and app.
+# For GPU training, install the CUDA build of torch/torchvision from https://pytorch.org first.
+torch>=2.1
+torchvision>=0.16
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+pillow
+kagglehub
+py7zr
+ipython
+streamlit>=1.44
