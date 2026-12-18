@@ -42,6 +42,16 @@ Adjust the names above if your folders differ.
 2. Open `FishDx_Experiment_Merged.ipynb` and run the cells in order. It builds the merged dataset and folds, trains every run on 5 folds, and writes results, figures and checkpoints to `fishdx_merged/`.
 3. Training was done on a Windows 10 laptop with an NVIDIA RTX 5060 Laptop GPU, Python 3.10.11, PyTorch 2.11.0 (CUDA 12.8) and torchvision 0.26.0. The full chain takes a long time; a single EfficientNet-B0 fold takes about 4 to 6 minutes.
 
+## Run the app
+
+```bash
+cd fishdx_streamlit
+pip install -r requirements.txt
+# put the exported checkpoint at model/best.pt, or point to it:
+export FISHDX_CKPT=path/to/best.pt      # Windows PowerShell: $env:FISHDX_CKPT="path\to\best.pt"
+streamlit run app.py
+```
+
 The app takes an uploaded or camera photo and shows the predicted class, the confidence, and the probability of all four classes. A slider (default 0.80) sets the confidence below which it warns that the result is uncertain. It runs on CPU.
 
 ## Results (merged dataset, 5-fold test, mean over folds)
@@ -52,7 +62,7 @@ The app takes an uploaded or camera photo and shows the predicted class, the con
 | ResNet-18, ImageNet-pretrained | 0.749 | 0.729 | 42.6 MB | 7.4 ms |
 | EfficientNet-B0, ImageNet-pretrained | 0.794 | 0.779 | 15.3 MB | 10 ms |
 | MobileNetV3-Small, ImageNet-pretrained | 0.791 | 0.776 | 5.8 MB | 4 ms |
-| Final configuration (EfficientNet-B0, class-weighted CE), 3 seeds | about 0.79 | 0.776 (sd 0.018) | 15.3 MB | 10 ms |
+| Final configuration (EfficientNet-B0, class-weighted CE), 3 seeds | about 0.79 | 0.776 (sd 0.022 over 3 seeds) | 15.3 MB | 10 ms |
 
 Final configuration: EfficientNet-B0, ImageNet-pretrained, augmentation, Adam lr 1e-4, batch 32, at most 25 epochs with early stopping (patience 8), class-weighted cross-entropy.
 
